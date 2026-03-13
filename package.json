@@ -1,0 +1,14 @@
+{
+  "name": "claude-realtime-chat",
+  "version": "1.0.0",
+  "description": "Voice-native conversation with Claude Code via OpenAI Realtime API",
+  "type": "module",
+  "main": "bridge.mjs",
+  "scripts": {
+    "start": "node bridge.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "ws": "^8.16.0"
+  }
+}
